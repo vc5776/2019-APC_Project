@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#008577</color>
+    <color name="colorPrimaryDark">#00574B</color>
+    <color name="colorAccent">#D81B60</color>
+    <color name="colorOrange">#FF8000</color>
+    <color name="colorCblue">#3A01DF</color>
+    <color name="colormint">#01DFA5</color>
+    <color name="colorwhite">#FFFFFF</color>
+    <color name="colorbrown">#8A2908</color>
+    <color name="colorwbrown">#61210B</color>
+    <color name="colorwblack">#000000</color>
+    <color name="colorwred">#FF0000</color>
+    <color name="colorwgreen">#04B404</color>
+    <color name="colorwpink">#FA58F4</color>
+    <color name="colorwy">#FFFF00</color>
+    <color name="colorwskyblue">#00BFFF</color>
+    <color name="colorwgray">#6E6E6E</color>
+    <color name="colorwv">#8000FF</color>
+    <color name="colorwice">#CEECF5</color>
+</resources>

@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/icon"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/btnBluetoothOn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="30dp"
+        android:text="블루투스 ON"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:background="@drawable/blue1"
+        />
+
+    <Button
+        android:id="@+id/btnBluetoothOff"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:text="블루투스 OFF"
+        app:layout_constraintStart_toEndOf="@+id/btnBluetoothOn"
+        app:layout_constraintTop_toTopOf="@+id/btnBluetoothOn"
+        android:background="@drawable/blue1"
+        />
+
+    <TextView
+        android:id="@+id/tvBluetoothStatus"
+        android:layout_width="100dp"
+        android:layout_height="20dp"
+        android:layout_marginTop="5dp"
+        android:gravity="center"
+        android:text="status"
+        app:layout_constraintStart_toStartOf="@+id/btnBluetoothOff"
+        app:layout_constraintTop_toBottomOf="@+id/btnBluetoothOff" />
+
+    <TextView
+        android:id="@+id/tvBluetoothStatus1"
+        android:layout_width="80dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="20dp"
+        android:textSize="25dp"
+        android:text="전등1"
+        android:textColor="@color/colorwblack"
+        app:layout_constraintStart_toStartOf="@+id/btnBluetoothOn"
+        app:layout_constraintTop_toBottomOf="@+id/btnBluetoothOn" />
+
+    <Button
+        android:id="@+id/btnConnect"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginTop="0dp"
+        android:layout_marginLeft="8dp"
+        android:text="연결하기"
+        app:layout_constraintStart_toEndOf="@+id/btnBluetoothOff"
+        app:layout_constraintTop_toTopOf="@+id/btnBluetoothOff"
+        android:background="@drawable/blue1"
+        />
+
+    <Button
+        android:id="@+id/btnSendData1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp"
+        android:text="빨간"
+        app:layout_constraintStart_toStartOf="@+id/tvBluetoothStatus1"
+        app:layout_constraintTop_toBottomOf="@+id/tvBluetoothStatus1"
+        android:background="@drawable/red1"
+        />
+
+    <Button
+        android:id="@+id/btnSendData2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:text="초록"
+        app:layout_constraintStart_toEndOf="@+id/btnSendData1"
+        app:layout_constraintTop_toTopOf="@+id/btnSendData1"
+        android:background="@drawable/green1"
+        />
+
+    <Button
+        android:id="@+id/btnSendData3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:text="파랑"
+        app:layout_constraintStart_toEndOf="@+id/btnSendData2"
+        app:layout_constraintTop_toTopOf="@+id/btnSendData2"
+        android:background="@drawable/blue2"
+        />
+
+
+    <TextView
+        android:id="@+id/tvBluetoothStatus2"
+        android:layout_width="80dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="20dp"
+        android:textSize="25dp"
+        android:textColor="@color/colorwblack"
+        android:text="전등2"
+        app:layout_constraintStart_toStartOf="@+id/btnSendData1"
+        app:layout_constraintTop_toBottomOf="@+id/btnSendData1" />
+
+
+
+    <Button
+        android:id="@+id/btnSendData4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/colorwblack"
+        android:text="빨간"
+        app:layout_constraintStart_toStartOf="@+id/tvBluetoothStatus2"
+        app:layout_constraintTop_toBottomOf="@+id/tvBluetoothStatus2"
+        android:background="@drawable/red1"
+        />
+
+
+    <Button
+        android:id="@+id/btnSendData5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:text="초록"
+        app:layout_constraintStart_toEndOf="@+id/btnSendData4"
+        app:layout_constraintTop_toTopOf="@+id/btnSendData4"
+        android:background="@drawable/green1"
+        />
+    <Button
+        android:id="@+id/btnSendData6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:text="파랑"
+        app:layout_constraintStart_toEndOf="@+id/btnSendData5"
+        app:layout_constraintTop_toTopOf="@+id/btnSendData5"
+        android:background="@drawable/blue2"
+        />
+
+    <TextView
+        android:id="@+id/tvBluetoothStatus3"
+        android:layout_width="180dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="20dp"
+        android:textSize="25dp"
+        android:textColor="@color/colorwblack"
+        android:text="집안 가구 제어"
+        app:layout_constraintStart_toStartOf="@+id/btnSendData4"
+        app:layout_constraintTop_toBottomOf="@+id/btnSendData4" />
+
+    <Button
+        android:id="@+id/btnSendData9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="에어컨"
+        app:layout_constraintStart_toStartOf="@+id/tvBluetoothStatus3"
+        app:layout_constraintTop_toBottomOf="@+id/tvBluetoothStatus3"
+        android:background="@drawable/ice"
+        />
+
+    <Button
+        android:id="@+id/btnSendData10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:text="닫기"
+        app:layout_constraintStart_toEndOf="@+id/btnSendData9"
+        app:layout_constraintTop_toTopOf="@+id/btnSendData9"
+        android:background="@drawable/o1"
+        />
+
+    <Button
+        android:id="@+id/btnSendData11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:text="열기"
+        app:layout_constraintStart_toEndOf="@+id/btnSendData10"
+        app:layout_constraintTop_toTopOf="@+id/btnSendData10"
+        android:background="@drawable/o1"
+        />
+
+    <Button
+        android:id="@+id/btnSendData12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/mint1"
+        android:text="자동"
+        app:layout_constraintStart_toStartOf="@+id/btnSendData9"
+        app:layout_constraintTop_toBottomOf="@+id/btnSendData9" />
+
+    <Button
+        android:id="@+id/btnSendData13"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:text="수동"
+        app:layout_constraintStart_toEndOf="@+id/btnSendData12"
+        app:layout_constraintTop_toTopOf="@+id/btnSendData12"
+        android:background="@drawable/mint1"
+        />
+
+
+    <TextView
+        android:id="@+id/tvBluetoothStatus4"
+        android:layout_width="180dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="20dp"
+        android:textSize="25dp"
+        android:textColor="@color/colorwblack"
+        android:text="집안 가구 제어"
+        app:layout_constraintStart_toStartOf="@+id/btnSendData12"
+        app:layout_constraintTop_toBottomOf="@+id/btnSendData12" />
+
+    <TextView
+        android:id="@+id/tvReceiveData"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="25dp"
+        android:textColor="@color/colorwblack"
+        android:text="Receive"
+        app:layout_constraintStart_toStartOf="@+id/tvBluetoothStatus4"
+        app:layout_constraintTop_toBottomOf="@+id/tvBluetoothStatus4" />
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
